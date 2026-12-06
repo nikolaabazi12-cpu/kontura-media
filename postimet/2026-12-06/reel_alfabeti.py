@@ -187,7 +187,7 @@ def kuadri(i):
     led_m = TOTAL_M if t >= T1 else led_mm / 1000 * TOTAL_M / (SUM_MM / 1000)
     # nënshkrimi
     y_c = AY0 + AH + 46
-    text(img, (84, y_c), "A–Z + Ç Ë · shkronja 20 cm · rregulli i paracaktuar", B6(30), GRI)
+    text(img, (84, y_c), "A–Z + Ç Ë · shkronja 20 cm · %d shirita" % NSH, B6(30), GRI)
     # numëruesi
     text(img, (84, y_c + 50), "LED GJITHSEJ", BC6(32), GRI, 1, "ls", 3)
     fj = JB(100)
