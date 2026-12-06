@@ -23,9 +23,12 @@ Këto 12 postime janë ato me të cilat nis profili @kontura.al. Çdo postim ka 
 | 01 · 27.11.2026 · 10:00 | U PUBLIKUA (ishte krijuar me draft: false) |
 | 02 · 28.11.2026 · 10:00 | U PUBLIKUA (ishte krijuar me draft: false) |
 | 03 · 29.11.2026 · 10:00 | U PUBLIKUA (ishte krijuar me draft: false) |
-| 04 · 30.11.2026 · 10:00 | DRAFT në Metricool (id 446723047), xhirimi 29.11 |
-| 05 · 02.12.2026 · 10:00 | DRAFT në Metricool (id 446723060), xhirimi 29.11 |
-| 06 · 03.12.2026 · 10:00 | DRAFT në Metricool (id 446723078), xhirimi 29.11 |
+| 04 · 30.11.2026 · 10:00 | DRAFT në Metricool (id 446723047), xhirimi 29.11 · NUK U PUBLIKUA (draft-i s'u miratua; data ka kaluar) |
+| 05 · 02.12.2026 · 10:00 | U PUBLIKUA (id 448202360) |
+| 06 · 03.12.2026 · 10:00 | U PUBLIKUA (id 448202563) |
+| 07 · 07.12.2026 · 10:00 | DRAFT në Metricool (id 456740163), xhirimi 06.12 |
+| 08 · 09.12.2026 · 10:00 | DRAFT në Metricool (id 456740181), xhirimi 06.12 |
+| 09 · 10.12.2026 · 10:00 | DRAFT në Metricool (id 456740202), xhirimi 06.12 |
 
 ## Për pronarin
 Pas publikimit, vendos «Pin» te postimet 01, 02 dhe 03 në aplikacionin e Instagram-it. Kjo nuk bëhet dot nga Metricool.
